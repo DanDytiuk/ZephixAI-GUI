@@ -4,3 +4,58 @@ C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\View\Settin
 C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\App.g.cs
 C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI_MarkupCompile.cache
 C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI_MarkupCompile.lref
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\libgcc_s_seh-1.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\libstdc++-6.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\libvosk.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\libwinpthread-1.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\AI-Companion GUI.exe.config
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\AI-Companion GUI.exe
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\AI-Companion GUI.pdb
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.Asio.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.Core.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.Midi.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.Wasapi.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.WinForms.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.WinMM.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Buffers.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Memory.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Security.AccessControl.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Text.Json.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\Vosk.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.Asio.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.Core.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.Midi.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.Wasapi.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.WinForms.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\NAudio.WinMM.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Buffers.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Memory.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Security.AccessControl.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Text.Json.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\View\MainWindow.baml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\View\SettingsWindow.baml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI.g.resources
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI_Companion_GUI.Properties.Resources.resources
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI.csproj.GenerateResource.cache
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI.csproj.CoreCompileInputs.cache
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Compa.C272EBC4.Up2Date
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI.exe
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI.pdb

@@ -27,17 +27,20 @@ namespace AI_Companion_GUI
     public static class MicrophoneWriteToCFG
     {
         private static readonly string cfgFilePath = "D:\\AIComp\\user.cfg";
+
         public static void SaveMicrophone(int MicroID, string MicroName)
         {
             try
             {
-                using StreamWriter writer = new(cfgFilePath, false);
-                writer.WriteLine($"MicroID = {MicroID}");
-                writer.WriteLine($"MicroName = {MicroName}");
+                using (StreamWriter writer = new StreamWriter(cfgFilePath, false))
+                {
+                    writer.WriteLine("MicroID = " + MicroID);
+                    writer.WriteLine("MicroName = " + MicroName);
+                }
             }
             catch (Exception er)
             {
-                Console.WriteLine($"Виникла помилка при записі до конфігураційного файлу: {er.Message}");
+                Console.WriteLine("Виникла помилка при записі до конфігураційного файлу: " + er.Message);
             }
         }
     }

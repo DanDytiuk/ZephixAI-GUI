@@ -18,7 +18,7 @@ namespace AI_Companion_GUI
 
         public void Start(string language, string modelPath)
         {
-            Task.Run(() => _recognizer.StartRecognition(language, modelPath, _logFile));
+            Task.Run(() => _recognizer.StartRecognition(language, _logFile));
 
             WatchForCommands();
         }

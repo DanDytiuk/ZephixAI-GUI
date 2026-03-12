@@ -78,30 +78,32 @@ namespace AI_Companion_GUI
             {
                 Model model = new Model(_modelPath);
 
-                using var waveIn = new WaveInEvent { WaveFormat = new WaveFormat(16000, 1) };
-
-                using var rec = new VoskRecognizer(model, 16000.0f);
-
-                waveIn.DataAvailable += (s, a) =>
+                using (var waveIn = new WaveInEvent())
+                using (var rec = new VoskRecognizer(model, 16000.0f))
                 {
-                    if (_stop) return;
+                    waveIn.WaveFormat = new WaveFormat(16000, 1);
 
-                    if (rec.AcceptWaveform(a.Buffer, a.BytesRecorded))
+                    waveIn.DataAvailable += (s, a) =>
                     {
-                        var result = rec.Result();
-                        SaveText(result, outputFile, language);
+                        if (_stop) return;
+
+                        if (rec.AcceptWaveform(a.Buffer, a.BytesRecorded))
+                        {
+                            var result = rec.Result();
+                            SaveText(result, outputFile, language);
+                        }
+                    };
+
+                    waveIn.StartRecording();
+                    Console.WriteLine($"[Vosk] Слухаю ({language}). Натисніть StopRecognition для завершення...");
+
+                    while (!_stop)
+                    {
+                        Thread.Sleep(100);
                     }
-                };
 
-                waveIn.StartRecording();
-                Console.WriteLine($"[Vosk] Слухаю ({language}). Натисніть StopRecognition для завершення...");
-
-                while (!_stop)
-                {
-                    Thread.Sleep(100);
+                    waveIn.StopRecording();
                 }
-
-                waveIn.StopRecording();
             }
             catch (Exception ex)
             {
@@ -116,13 +118,16 @@ namespace AI_Companion_GUI
 
         private static void SaveText(string jsonResult, string filePath, string lang)
         {
-            using var jsonDoc = JsonDocument.Parse(jsonResult);
-            var text = jsonDoc.RootElement.GetProperty("text").GetString();
-
-            if (!string.IsNullOrWhiteSpace(text))
+            using (var jsonDoc = JsonDocument.Parse(jsonResult))
             {
-                Console.WriteLine($" [{lang.ToUpper()}] → {text}");
-                File.AppendAllText(filePath, $"[{DateTime.Now:HH:mm:ss}] {text}{Environment.NewLine}");
+                var text = jsonDoc.RootElement.GetProperty("text").GetString();
+
+                if (!string.IsNullOrWhiteSpace(text))
+                {
+                    Console.WriteLine($" [{lang.ToUpper()}] → {text}");
+                    File.AppendAllText(filePath,
+                        $"[{DateTime.Now:HH:mm:ss}] {text}{Environment.NewLine}");
+                }
             }
         }
     }

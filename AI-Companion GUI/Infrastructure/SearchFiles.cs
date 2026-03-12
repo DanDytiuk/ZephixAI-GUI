@@ -29,26 +29,65 @@ namespace AI_Companion_GUI
         List<string> diskNames = DiskInfo.GetDiskNames(); // all disks in the current device
         private DirectoryInfo directoryInfo = null; // the info about the certain direct
 
-        static private HashSet<string> systemPaths = new HashSet<string>( // the hashset that checks if the direct is either system or not
+        static private HashSet<string> systemPaths = new HashSet<string>(
     Enum.GetValues(typeof(SystemDirectories))
     .Cast<SystemDirectories>()
-    .Select(dir => Path.GetFullPath( // The LINQ request that provides if the direct is either system or not
-        dir switch
+    .Select(dir =>
+    {
+        string path;
+
+        switch (dir)
         {
-            SystemDirectories.WindowsDirectory => @"C:\Windows",
-            SystemDirectories.ProgramFiles => @"C:\Program Files",
-            SystemDirectories.ProgramFilesx86 => @"C:\Program Files (x86)",
-            SystemDirectories.System32 => @"C:\Windows\System32",
-            SystemDirectories.TempDirectory => Path.GetTempPath(),
-            SystemDirectories.HomeDirectory => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "home"),
-            SystemDirectories.BinDirectory => "/bin",
-            SystemDirectories.SbinDirectory => "/sbin",
-            SystemDirectories.VarDirectory => "/var",
-            SystemDirectories.EtcDirectory => "/etc",
-            SystemDirectories.TmpDirectory => "/tmp",
-            _ => throw new ArgumentOutOfRangeException(nameof(dir), dir, null)
+            case SystemDirectories.WindowsDirectory:
+                path = @"C:\Windows";
+                break;
+
+            case SystemDirectories.ProgramFiles:
+                path = @"C:\Program Files";
+                break;
+
+            case SystemDirectories.ProgramFilesx86:
+                path = @"C:\Program Files (x86)";
+                break;
+
+            case SystemDirectories.System32:
+                path = @"C:\Windows\System32";
+                break;
+
+            case SystemDirectories.TempDirectory:
+                path = Path.GetTempPath();
+                break;
+
+            case SystemDirectories.HomeDirectory:
+                path = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "home");
+                break;
+
+            case SystemDirectories.BinDirectory:
+                path = "/bin";
+                break;
+
+            case SystemDirectories.SbinDirectory:
+                path = "/sbin";
+                break;
+
+            case SystemDirectories.VarDirectory:
+                path = "/var";
+                break;
+
+            case SystemDirectories.EtcDirectory:
+                path = "/etc";
+                break;
+
+            case SystemDirectories.TmpDirectory:
+                path = "/tmp";
+                break;
+
+            default:
+                throw new ArgumentOutOfRangeException(nameof(dir), dir, null);
         }
-    ))
+
+        return Path.GetFullPath(path);
+    })
 );
         // Search by name
         private static void Search(DirectoryInfo dr, string name)

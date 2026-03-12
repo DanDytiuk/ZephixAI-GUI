@@ -51,7 +51,7 @@ namespace AI_Companion_GUI
 
         public static string ExecuteCommand(string command)
         {
-            var parts = command.Split(' ', 3, StringSplitOptions.RemoveEmptyEntries);
+            var parts = command.Split(new[] { ' ' }, 3, StringSplitOptions.RemoveEmptyEntries);
 
             if (parts.Length < 2)
                 return "Невірна команда";
@@ -59,20 +59,26 @@ namespace AI_Companion_GUI
             var action = parts[0].ToLower();
             var path = parts[1];
 
-            return action switch
+            switch (action)
             {
-                "create" => parts.Length == 3
-                    ? CreateNewFile(path, parts[2])
-                    : "Не вказано вміст файлу",
+                case "create":
+                    if (parts.Length == 3)
+                        return CreateNewFile(path, parts[2]);
+                    else
+                        return "Не вказано вміст файлу";
 
-                "update" => parts.Length == 3
-                    ? UpdateFile(path, parts[2])
-                    : "Не вказано новий вміст файлу",
+                case "update":
+                    if (parts.Length == 3)
+                        return UpdateFile(path, parts[2]);
+                    else
+                        return "Не вказано новий вміст файлу";
 
-                "delete" => DeleteFile(path),
+                case "delete":
+                    return DeleteFile(path);
 
-                _ => "Невідома команда"
-            };
+                default:
+                    return "Невідома команда";
+            }
         }
     }
 }
