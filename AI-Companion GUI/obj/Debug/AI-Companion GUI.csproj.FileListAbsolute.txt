@@ -1,0 +1,6 @@
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI.csproj.AssemblyReference.cache
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\View\MainWindow.g.cs
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\View\SettingsWindow.g.cs
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\App.g.cs
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI_MarkupCompile.cache
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI_MarkupCompile.lref

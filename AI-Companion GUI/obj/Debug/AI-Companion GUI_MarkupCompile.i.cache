@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-C:\Users\Daniil\source\repos\AI-Companion GUI\AI-Companion GUI\obj\Debug\
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\
 AI_Companion_GUI
 none
 false
 DEBUG;TRACE
-C:\Users\Daniil\source\repos\AI-Companion GUI\AI-Companion GUI\App.xaml
-1219584333
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\App.xaml
+2151047816
 
-91544082196
-13-1310406943
-MainWindow.xaml;
+21-164066623
+36-51861011
+View\MainWindow.xaml;View\SettingsWindow.xaml;
 
-False
+True
 
