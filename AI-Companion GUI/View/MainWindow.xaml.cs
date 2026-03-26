@@ -1,4 +1,5 @@
-﻿using System;
+﻿using AI_Companion_GUI.ViewModels;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;

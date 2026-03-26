@@ -59,3 +59,11 @@ C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companio
 C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Compa.C272EBC4.Up2Date
 C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI.exe
 C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\AI-Companion GUI.pdb
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\MaterialDesignColors.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\App.baml
+C:\Users\Daniil\source\repos\ZephixAI-GUI\AI-Companion GUI\obj\Debug\GeneratedInternalTypeHelper.g.cs

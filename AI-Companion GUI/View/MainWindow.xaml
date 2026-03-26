@@ -3,10 +3,17 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:AI_Companion_GUI"
+        xmlns:local="clr-namespace:AI_Companion_GUI" 
+        xmlns:vm="clr-namespace:AI_Companion_GUI.ViewModels" 
         mc:Ignorable="d"
-        Title="Zephix" Height="450" Width="800">
-    <Grid>
-        
-    </Grid>
+        Title="Zephix" Height="900" Width="1600">
+    <Window.DataContext>
+        <vm:MainWindowViewModel/>
+    </Window.DataContext>
+    <DockPanel>
+        <Menu DockPanel.Dock="Top" Background="Gold">
+            <MenuItem Header="Налаштування" Command="{Binding OpenSettingsCommand}"></MenuItem>
+            <MenuItem Header="Закрити" Command="{Binding CloseAppCommand}"></MenuItem>
+        </Menu>
+    </DockPanel>
 </Window>

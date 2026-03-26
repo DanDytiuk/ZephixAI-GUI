@@ -1,16 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using AI_Companion_GUI.ViewModels;
 using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
 
 namespace AI_Companion_GUI.View
 {
@@ -22,6 +11,12 @@ namespace AI_Companion_GUI.View
         public SettingsWindow()
         {
             InitializeComponent();
+            var vm = new SettingsWindowViewModel
+            {
+                CloseAction = Close
+            };
+
+            DataContext = vm;
         }
     }
 }

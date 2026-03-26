@@ -1,11 +1,26 @@
-﻿using System;
+﻿using NAudio.Wave;
+using System;
+using System.Collections.Generic;
 using System.IO;
-using NAudio.Wave;
 
 namespace AI_Companion_GUI
 {
     public static class MicrophoneManager
     {
+
+        public static List<(int Id, string Name)> GetMicrophones()
+        {
+            var list = new List<(int, string)>();
+
+            for (int i = 0; i < WaveInEvent.DeviceCount; i++)
+            {
+                var device = WaveInEvent.GetCapabilities(i);
+                list.Add((i, device.ProductName));
+            }
+
+            return list;
+        }
+
         public static void ListMicroDevices()
         {
             int waveInDevices = WaveInEvent.DeviceCount;
@@ -26,7 +41,7 @@ namespace AI_Companion_GUI
     }
     public static class MicrophoneWriteToCFG
     {
-        private static readonly string cfgFilePath = "D:\\AIComp\\user.cfg";
+        private static readonly string cfgFilePath = "C:\\AIComp\\user.cfg";
 
         public static void SaveMicrophone(int MicroID, string MicroName)
         {

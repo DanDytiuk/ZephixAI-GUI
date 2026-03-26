@@ -3,10 +3,29 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:AI_Companion_GUI.ViewModels"
         xmlns:local="clr-namespace:AI_Companion_GUI.View"
         mc:Ignorable="d"
-        Title="SettingsWindow" Height="450" Width="800">
+        Title="Налаштування Zephix" Height="450" Width="800">
+    <Window.DataContext>
+        <vm:SettingsWindowViewModel/>
+    </Window.DataContext>
     <Grid>
-        
+        <ComboBox 
+            Width="250"
+            Margin="10,36,540,0"
+            ItemsSource="{Binding Microphones}"
+            SelectedItem="{Binding SelectedMicrophone}"
+            DisplayMemberPath="Name" VerticalAlignment="Top"/>
+        <Button 
+            Content="Зберегти мікрофон"
+            Command="{Binding SaveMicrophoneCommand}" 
+            Margin="381,34,243,360">
+        </Button>
+        <TextBlock HorizontalAlignment="Left" 
+                   Margin="86,10,0,0" 
+                   TextWrapping="Wrap" 
+                   Text="Вибір мікрофону" 
+                   VerticalAlignment="Top"/>
     </Grid>
 </Window>

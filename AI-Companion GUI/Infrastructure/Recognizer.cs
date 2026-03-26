@@ -76,7 +76,7 @@ namespace AI_Companion_GUI
 
             try
             {
-                Model model = new Model(_modelPath);
+                Vosk.Model model = new Vosk.Model(_modelPath);
 
                 using (var waveIn = new WaveInEvent())
                 using (var rec = new VoskRecognizer(model, 16000.0f))
